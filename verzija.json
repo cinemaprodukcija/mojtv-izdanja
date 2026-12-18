@@ -1,1 +1,1 @@
-{"verzija":"1.25.0","build":85,"arm64":"MojTV-arm64.apk","armv7":"MojTV-armv7-TV.apk","opis":"Novi ekran Sad na TV-u (što je trenutno u eteru, koliko je ostalo i što slijedi). U playeru info traka sa satom i tehničkim podacima (rezolucija, fps, kodek, bitrate, zvuk)."}
+{"verzija":"1.25.1","build":86,"arm64":"MojTV-arm64.apk","armv7":"MojTV-armv7-TV.apk","opis":"Pogledane epizode jasno označene (zeleno, POGLEDANO), ručno označavanje gumbom ✓ (epizoda, sve do ove, cijela sezona), broj pogledanih na sezoni, red epizode se više ne reže kod fokusa."}
