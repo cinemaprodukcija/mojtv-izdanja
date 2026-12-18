@@ -1,1 +1,1 @@
-{"verzija": "1.30.7", "build": 100, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "TV: veći posteri filmova i serija na početnoj, u Filmovima i Serijama."}
+{"verzija": "1.31.0", "build": 101, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "TV: osvježavanje ekrana se usklađuje s filmom (24 fps → 24 Hz) za glatku sliku bez trzanja. Može se isključiti u Postavkama."}
