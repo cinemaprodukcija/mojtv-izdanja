@@ -1,7 +1,7 @@
 {
-  "verzija": "1.24.4",
-  "build": 80,
+  "verzija": "1.24.5",
+  "build": 81,
   "arm64": "MojTV-arm64.apk",
   "armv7": "MojTV-armv7-TV.apk",
-  "opis": "Nadogradnje sada stižu s GitHuba."
+  "opis": "Probna nadogradnja preko GitHuba."
 }
