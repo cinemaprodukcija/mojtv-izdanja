@@ -1,1 +1,1 @@
-{"verzija": "1.30.2", "build": 95, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Izbornici u playeru (opcije, zvuk i titlovi, emisija, isječak) sada su na sredini ekrana i uvijek se vide cijeli – dulji popis se lista."}
+{"verzija": "1.30.3", "build": 96, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Filmovi i serije: preporuke su sada u istaknutom slideshowu na vrhu, povratak gore prikazuje cijelu sliku, slika se ne mijenja dok si na gumbima. Dijagnostika zastajkivanja u info traci playera."}
