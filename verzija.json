@@ -1,7 +1,7 @@
 {
-  "verzija": "1.24.6",
-  "build": 82,
+  "verzija": "1.24.7",
+  "build": 83,
   "arm64": "MojTV-arm64.apk",
   "armv7": "MojTV-armv7-TV.apk",
-  "opis": "Glađa uvodna animacija: učitavanje više ne smeta animaciji, a na TV-u je animacija lakša."
+  "opis": "Ekran učitavanja: napredak za svaku stavku (postotak, MB) i ukupni postotak, broj učitanih kanala, filmova i serija. Ispravak: filmovi i serije se opet učitavaju odmah pri pokretanju."
 }
