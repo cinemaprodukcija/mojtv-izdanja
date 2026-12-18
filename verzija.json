@@ -1,1 +1,1 @@
-{"verzija": "1.32.0", "build": 102, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "TV: filmovi i serije sada se puštaju preko ExoPlayera (Androidov player, slika izravno na ekran) – rješava trzanje. Natrag na mpv: gumb Player u playeru ili u Postavkama."}
+{"verzija": "1.33.0", "build": 103, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "TV program sada također ide preko ExoPlayera na Android TV-u (bolja slika i boje, bez trzanja). Trake s podacima se same sakriju ako se ništa ne odabere."}
