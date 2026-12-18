@@ -1,7 +1,1 @@
-{
-  "verzija": "1.24.8",
-  "build": 84,
-  "arm64": "MojTV-arm64.apk",
-  "armv7": "MojTV-armv7-TV.apk",
-  "opis": "Nova pozadina uvoda: mreža veza preko cijelog ekrana po kojoj putuju paketi podataka."
-}
+{"verzija":"1.25.0","build":85,"arm64":"MojTV-arm64.apk","armv7":"MojTV-armv7-TV.apk","opis":"Novi ekran Sad na TV-u (što je trenutno u eteru, koliko je ostalo i što slijedi). U playeru info traka sa satom i tehničkim podacima (rezolucija, fps, kodek, bitrate, zvuk)."}
