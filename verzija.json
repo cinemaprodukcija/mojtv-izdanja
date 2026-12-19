@@ -1,1 +1,1 @@
-{"verzija": "1.38.2", "build": 111, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Okvir i sjaj odabrane kartice crtaju se iznad svega – vide se cijeli i kad je kartica uz drugu (desno, ispod)."}
+{"verzija": "1.38.3", "build": 112, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Krug učitavanja na ExoPlayeru više ne ostaje upaljen dok video normalno ide – pokazuje se samo kad slika stvarno stoji."}
