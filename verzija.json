@@ -1,1 +1,1 @@
-{"verzija": "1.39.4", "build": 119, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Zasticena pohrana lozinki, cista sigurnosna kopija, odjava brise rezervni racun, brze odustajanje od kanala bez slike"}
+{"verzija": "1.39.5", "build": 120, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Ponovni pokusaj kod prekida veze, sigurno citanje vremena arhive, zastita od zakasnjelog otvaranja kanala"}
