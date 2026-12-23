@@ -1,1 +1,1 @@
-{"verzija": "1.53.0", "build": 148, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Brzina: popisi se učitavaju bez zastajkivanja slike, pretraga ne trza tipkanje, fokus odmah u polju pretrage, TV izbornik s jasnim okvirom, naslovna slika filma bez skakanja"}
+{"verzija": "1.54.0", "build": 149, "arm64": "MojTV-arm64.apk", "armv7": "MojTV-armv7-TV.apk", "opis": "Brzina: početni ekran više ne prolazi cijeli vodič i popis filmova kod svakog osvježavanja (zastoj nakon filma i kod favorita), okvir fokusa u uskom izborniku"}
